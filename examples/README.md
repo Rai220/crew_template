@@ -8,3 +8,4 @@
 - [Горький урок](bitter_lesson.md)
 - [Источник или навык](reference.md)
 - [Альтернативная специальность](operations-profile.md)
+- [Форма отчета о самооптимизации](self-optimization-report.md) для [полного цикла ревизии](../docs/self-optimization.md)
